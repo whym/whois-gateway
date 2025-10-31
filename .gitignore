@@ -1,18 +1,19 @@
-# Byte-compiled / optimized / DLL files
+# 🧠 Kompilované soubory
 __pycache__/
 *.py[cod]
+*$py.class
 
-# C extensions
+# 🧩 C rozšíření
 *.so
 
-# Distribution / packaging
+# 📦 Distribuce / balení
 .Python
-env/
-bin/
 build/
 develop-eggs/
 dist/
+downloads/
 eggs/
+.eggs/
 lib/
 lib64/
 parts/
@@ -22,33 +23,62 @@ var/
 .installed.cfg
 *.egg
 
-# Installer logs
-pip-log.txt
-pip-delete-this-directory.txt
+# 🧪 Virtuální prostředí
+venv/
+ENV/
+env/
+.venv/
 
-# Unit test / coverage reports
+# 🛠️ PyInstaller
+*.manifest
+*.spec
+
+# 🧪 Testování a pokrytí
 htmlcov/
 .tox/
+.nox/
 .coverage
+.coverage.*
 .cache
 nosetests.xml
 coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
 
-# Translations
-*.mo
+# 📓 Jupyter Notebook
+.ipynb_checkpoints
 
-# Mr Developer
-.mr.developer.cfg
-.project
-.pydevproject
+# 🐍 pyenv
+.python-version
 
-# Rope
-.ropeproject
+# 🧮 mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
 
-# Django stuff:
-*.log
-*.pot
+# 🔍 Pyre
+.pyre/
 
-# Sphinx documentation
-docs/_build/
+# 🧠 Pylint, Bandit, Ruff, atd.
+*.lint
+*.bandit
+*.ruff
 
+# 🧠 IDE a editory
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# 🖥️ OS specifické soubory
+.DS_Store
+Thumbs.db
+
+# 🔐 Citlivé soubory
+.env
+.env.*
+.secret
+*.pem
+*.key
+*.crt
